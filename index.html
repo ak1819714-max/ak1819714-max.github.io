@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>هدايا ومنتجات مخصصة | اختار الموديل والمقاس وخلّيها شبهك</title>
+    <link
+      id="dynamic-favicon"
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Arial, sans-serif' font-weight='700' font-size='34'%3EC%3C/text%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('customize_branding_head_v1');
+          if (!raw) return;
+          var cached = JSON.parse(raw);
+          if (cached && cached.title) {
+            document.title =
+              location.pathname.indexOf('/admin') === 0
+                ? (cached.brand || 'متجر الهدايا المخصصة') + ' | لوحة الإدارة'
+                : cached.title;
+          }
+          if (cached && cached.icon) {
+            var fav = document.getElementById('dynamic-favicon');
+            if (fav) fav.setAttribute('href', cached.icon);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta
+      name="description"
+      content="اختار المنتج والموديل والمقاس اللي يناسبك من ميداليات وبازل وألبومات وسلاسل مفاتيح، وبعدها تقدر تحط صورتك واسمك بالخط اللي تحبه مع متابعة فورية للطلب."
+    />
+    <meta property="og:title" content="متجر الهدايا والمنتجات المخصصة" />
+    <meta
+      property="og:description"
+      content="اختار المنتج والمقاس اللي يعجبك الأول، وخصّصه بصورتك وكلامك وشوف شكله قبل ما تطلب."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@700&family=JetBrains+Mono:wght@700&family=Plus+Jakarta+Sans:wght@700;800&family=Readex+Pro:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-15tGkkZ0.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-Dl_DZoUm.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-vendor-DKQXkbyq.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-vendor-CvFWsudI.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DvzG8r_T.css">
+  </head>
+  <body class="bg-[#F4F7FB] text-[#0F172A] font-bold antialiased selection:bg-[#2563EB]/20 selection:text-[#0F172A]">
+    <div id="root"></div>
+  </body>
+</html>
